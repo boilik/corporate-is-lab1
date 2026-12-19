@@ -1,0 +1,29 @@
+[
+{
+  "model": "employees.employee",
+  "pk": 1,
+  "fields": {
+    "full_name": "Анна Соколова",
+    "position": "Аналитик",
+    "hired_at": "2025-09-01"
+  }
+},
+{
+  "model": "employees.employee",
+  "pk": 2,
+  "fields": {
+    "full_name": "Илья Миронов",
+    "position": "Разработчик",
+    "hired_at": "2026-02-16"
+  }
+},
+{
+  "model": "employees.employee",
+  "pk": 3,
+  "fields": {
+    "full_name": "Мария Белова",
+    "position": "Тестировщик",
+    "hired_at": "2026-04-20"
+  }
+}
+]
