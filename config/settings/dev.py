@@ -8,3 +8,13 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+# LOGGING["loggers"]["django.db.backends"] = {
+#     "handlers": ["console"],
+#     "level": "DEBUG",
+#     "propagate": False,
+# }
+
+INSTALLED_APPS += ["debug_toolbar"]
+MIDDLEWARE.insert(0, "debug_toolbar.middleware.DebugToolbarMiddleware")
+INTERNAL_IPS = ["127.0.0.1"]
