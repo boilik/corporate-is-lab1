@@ -1,11 +1,28 @@
 [
 {
+  "model": "employees.department",
+  "pk": 1,
+  "fields": {
+    "name": "Продажи",
+    "description": "Работа с клиентами и сопровождение сделок"
+  }
+},
+{
+  "model": "employees.department",
+  "pk": 2,
+  "fields": {
+    "name": "Разработка",
+    "description": "Создание и тестирование программного обеспечения"
+  }
+},
+{
   "model": "employees.employee",
   "pk": 1,
   "fields": {
     "full_name": "Анна Соколова",
     "position": "Аналитик",
-    "hired_at": "2025-09-01"
+    "hired_at": "2025-09-01",
+    "department": 1
   }
 },
 {
@@ -14,7 +31,8 @@
   "fields": {
     "full_name": "Илья Миронов",
     "position": "Разработчик",
-    "hired_at": "2026-02-16"
+    "hired_at": "2026-02-16",
+    "department": 2
   }
 },
 {
@@ -23,7 +41,8 @@
   "fields": {
     "full_name": "Мария Белова",
     "position": "Тестировщик",
-    "hired_at": "2026-04-20"
+    "hired_at": "2026-04-20",
+    "department": 2
   }
 }
 ]
